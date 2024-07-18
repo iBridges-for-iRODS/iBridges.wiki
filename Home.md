@@ -6,4 +6,4 @@ The iBridges wiki is mostly used for developers to keep track of the development
 
 ### Python
 
-<3.10 `Metadata.delete`: Type checking disabled, because ElipsisType is not available
+<3.10 `Metadata.delete`: Type checking disabled, because `ElipsisType` is not available
